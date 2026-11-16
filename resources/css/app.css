@@ -1,0 +1,141 @@
+@import 'tailwindcss';
+
+@layer components {
+  .hero-badge {
+    @apply inline-block bg-white/16 border border-white/25 rounded-full px-1 py-1 text-sm font-bold tracking-wider uppercase mb-2;
+  }
+
+  .hero {
+    @apply bg-gradient-to-b from-blue-600 to-blue-800 text-white py-20 px-4 overflow-hidden;
+  }
+
+  .hero::after {
+    content: "";
+    @apply absolute right-0 top-0 w-28 h-28 rounded-full bg-white/7;
+  }
+
+  .hero::before {
+    content: "";
+    @apply absolute left-0 bottom-0 w-24 h-24 rounded-full bg-white/5;
+  }
+
+  .hero h1 {
+    @apply font-extrabold leading-none;
+  }
+
+  .hero .lead {
+    @apply text-white/85 text-base;
+  }
+
+  .hero-card {
+    @apply bg-white rounded-xl shadow-xl py-4 text-gray-696969;
+  }
+
+  .stat-box {
+    @apply bg-white rounded-sm shadow-sm p-2.5 flex-1 border-y border-gray-336 border-l-4;
+  }
+
+  .stat-box .stat-number {
+    @apply text-2xl font-extrabold text-2C2C2C leading-1;
+  }
+
+  .stat-box .stat-label {
+    @apply text-xs uppercase tracking-wide text-858796 font-bold;
+  }
+
+  .stat-box.green { @apply border-l-green-500; }
+  .stat-box.orange { @apply border-l-orange-500; }
+  .stat-box.blue { @apply border-l-blue-500; }
+
+  .section {
+    @apply py-16;
+  }
+
+  .section-title {
+    @apply font-extrabold text-2A3B45 mb-1;
+  }
+
+  .section-subtitle {
+    @apply text-858796 max-w-640 mx-auto mb-6;
+  }
+
+  .card-soft {
+    @apply bg-white rounded-sm border-0 shadow-sm;
+  }
+
+  .card-soft .card-header {
+    @apply bg-white border-b border-E3E6F0 font-bold text-3A3B45 rounded-sm rounded-sm rounded-r-0 px-1.5 py-1.25;
+  }
+
+  .form-control-user {
+    @apply rounded-sm p-1 text-sm border border-D1D3E2 w-auto;
+  }
+
+  .form-control-user:focus {
+    @apply border-BAC8F3 shadow-sm shadow-0 w-auto;
+  }
+
+  .btn-rounded {
+    @apply rounded-full px-2.5 py-1.5 font-bold;
+  }
+
+  .feature-icon {
+    @apply w-14 h-14 rounded-full flex items-center justify-center text-1S73DF mb-4 bg-1S73DF1;
+  }
+
+  .table-frontend thead th {
+    @apply border-0 border-b-2 border-E3E6F0 text-xs uppercase tracking-wider text-858796 font-bold whitespace-nowrap;
+  }
+
+  .table-frontend td {
+    @apply align-middle border border-EEF0F7 text-sm;
+  }
+
+  .photo-thumb {
+    @apply w-14 h-14 rounded-sm object-cover border border-E3E6F0;
+  }
+
+  .frontend-footer {
+    @apply bg-2C2F3F text-white/7;
+  }
+
+  .frontend-footer a {
+    @apply text-white/7 no-underline;
+  }
+
+  .frontend-footer a:hover {
+    @apply text-white;
+  }
+
+  .footer-copyright {
+    @apply bg-242633 text-white/55;
+  }
+
+  .profile-hero {
+    @apply bg-gradient-to-b from-green-500 to-green-600 text-white py-8;
+  }
+
+  .profile-hero h1 {
+    @apply font-extrabold;
+  }
+
+  .step-number {
+    @apply w-10 h-10 rounded-full bg-1S73DF text-white flex items-center justify-center font-extrabold;
+  }
+
+  .badge-light {
+    @apply bg-gray-200 text-gray-700 px-2 py-1 text-sm;
+  }
+
+  .badge-success {
+    @apply bg-green-100 text-green-800 px-3 py-2;
+  }
+
+  .badge-warning {
+    @apply bg-yellow-100 text-yellow-800 px-3 py-2;
+  }
+
+  .badge-secondary {
+    @apply bg-gray-200 text-gray-700 px-3 py-2;
+  }
+}
